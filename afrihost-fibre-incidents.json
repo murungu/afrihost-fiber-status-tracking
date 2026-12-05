@@ -255,84 +255,6 @@
           ]
         },
         {
-          "id": 18565,
-          "title": "FMAS Outage | Cosmo Creek, Brentwood & Cosmo City",
-          "description": "FMAS has informed us of a network outage affecting Cosmo Creek, Brentwood & Cosmo City, affected clients will experience limited to no connectivity. FMAS engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
-          "resolution": null,
-          "product_id": 2,
-          "impact_id": 3,
-          "expires_at": null,
-          "resolved_at": null,
-          "should_notify": 0,
-          "created_at": "2026-12-01 18:19:40",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 3,
-            "name": "Medium Impact",
-            "slug": "medium-impact",
-            "description": "A few problems",
-            "order": 2
-          },
-          "categories": [
-            {
-              "id": 45,
-              "name": "FMAS Networks",
-              "slug": "fmas-networks",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18565,
-                "category_id": 45
-              }
-            }
-          ],
-          "updates": [
-            {
-              "id": 1187,
-              "notice_id": 18565,
-              "content": "Technicians have been dispatched and are working on identifying the source of the problem and determine the necessary corrective measures to restore connectivity.",
-              "created_by_id": 33,
-              "created_at": "2026-12-04 16:17:51"
-            }
-          ],
-          "provinces": [
-            {
-              "id": 1,
-              "name": "Gauteng",
-              "slug": "gauteng"
-            }
-          ],
-          "cities": [
-            {
-              "id": 35,
-              "name": "Roodepoort",
-              "slug": "roodepoort",
-              "province_id": 1
-            },
-            {
-              "id": 53,
-              "name": "Randburg",
-              "slug": "randburg",
-              "province_id": 1
-            }
-          ],
-          "suburbs": [
-            {
-              "id": 729,
-              "name": "Cosmo City",
-              "slug": "cosmo-city",
-              "city_id": 53
-            }
-          ]
-        },
-        {
           "id": 18558,
           "title": "Openserve outage | Florida",
           "description": "Openserve has informed us of a network outage affecting Florida, affected clients will experience limited to no connectivity. Openserve engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
@@ -1099,70 +1021,6 @@
           "suburbs": []
         },
         {
-          "id": 18559,
-          "title": "Metrofibre Outage | Big Tree Estate",
-          "description": "Metrofibre has informed us of a network outage affecting Big Tree Estate, affected clients will experience limited to no connectivity. Metrofibre engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
-          "resolution": null,
-          "product_id": 2,
-          "impact_id": 3,
-          "expires_at": null,
-          "resolved_at": "2026-12-01 15:32:51",
-          "should_notify": 0,
-          "created_at": "2026-12-01 13:50:37",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 3,
-            "name": "Medium Impact",
-            "slug": "medium-impact",
-            "description": "A few problems",
-            "order": 2
-          },
-          "categories": [
-            {
-              "id": 9,
-              "name": "MetroFibre",
-              "slug": "metrofibre",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18559,
-                "category_id": 9
-              }
-            }
-          ],
-          "updates": [],
-          "provinces": [
-            {
-              "id": 1,
-              "name": "Gauteng",
-              "slug": "gauteng"
-            }
-          ],
-          "cities": [
-            {
-              "id": 53,
-              "name": "Randburg",
-              "slug": "randburg",
-              "province_id": 1
-            }
-          ],
-          "suburbs": [
-            {
-              "id": 80,
-              "name": "North Riding",
-              "slug": "north-riding",
-              "city_id": 53
-            }
-          ]
-        },
-        {
           "id": 18561,
           "title": "Vumatel Reach Outage | Daveyton",
           "description": "Vumatel Reach has informed us of a network outage affecting Daveyton, affected clients will experience limited to no connectivity. Vumatel Reach engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
@@ -1287,6 +1145,84 @@
               "name": "Lenasia",
               "slug": "lenasia",
               "city_id": 8
+            }
+          ]
+        },
+        {
+          "id": 18565,
+          "title": "FMAS Outage | Cosmo Creek, Brentwood & Cosmo City",
+          "description": "FMAS has informed us of a network outage affecting Cosmo Creek, Brentwood & Cosmo City, affected clients will experience limited to no connectivity. FMAS engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
+          "resolution": null,
+          "product_id": 2,
+          "impact_id": 3,
+          "expires_at": null,
+          "resolved_at": "2026-12-05 12:35:32",
+          "should_notify": 0,
+          "created_at": "2026-12-01 18:19:40",
+          "product": {
+            "id": 2,
+            "name": "Fibre",
+            "slug": "fibre-broadband",
+            "sort_order": 2,
+            "description": null,
+            "has_location": 1
+          },
+          "impact": {
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
+          },
+          "categories": [
+            {
+              "id": 45,
+              "name": "FMAS Networks",
+              "slug": "fmas-networks",
+              "product_id": 2,
+              "deleted_at": null,
+              "pivot": {
+                "notice_id": 18565,
+                "category_id": 45
+              }
+            }
+          ],
+          "updates": [
+            {
+              "id": 1187,
+              "notice_id": 18565,
+              "content": "Technicians have been dispatched and are working on identifying the source of the problem and determine the necessary corrective measures to restore connectivity.",
+              "created_by_id": 33,
+              "created_at": "2026-12-04 16:17:51"
+            }
+          ],
+          "provinces": [
+            {
+              "id": 1,
+              "name": "Gauteng",
+              "slug": "gauteng"
+            }
+          ],
+          "cities": [
+            {
+              "id": 35,
+              "name": "Roodepoort",
+              "slug": "roodepoort",
+              "province_id": 1
+            },
+            {
+              "id": 53,
+              "name": "Randburg",
+              "slug": "randburg",
+              "province_id": 1
+            }
+          ],
+          "suburbs": [
+            {
+              "id": 729,
+              "name": "Cosmo City",
+              "slug": "cosmo-city",
+              "city_id": 53
             }
           ]
         },
