@@ -7,6 +7,63 @@
     "notices": {
       "open": [
         {
+          "id": 18580,
+          "title": "Frogfoot degraded services | Nelspruit",
+          "description": "Frogfoot has informed us of a network problem affecting Nelspruit, affected clients will experience degraded services. Frogfoot engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
+          "resolution": null,
+          "product_id": 2,
+          "impact_id": 3,
+          "expires_at": null,
+          "resolved_at": null,
+          "should_notify": 0,
+          "created_at": "2026-12-06 12:05:48",
+          "product": {
+            "id": 2,
+            "name": "Fibre",
+            "slug": "fibre-broadband",
+            "sort_order": 2,
+            "description": null,
+            "has_location": 1
+          },
+          "impact": {
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
+          },
+          "categories": [
+            {
+              "id": 7,
+              "name": "Frogfoot",
+              "slug": "frogfoot",
+              "product_id": 2,
+              "deleted_at": null,
+              "pivot": {
+                "notice_id": 18580,
+                "category_id": 7
+              }
+            }
+          ],
+          "updates": [],
+          "provinces": [
+            {
+              "id": 9,
+              "name": "Mpumalanga",
+              "slug": "mpumalanga"
+            }
+          ],
+          "cities": [
+            {
+              "id": 674,
+              "name": "Nelspruit",
+              "slug": "nelspruit",
+              "province_id": 9
+            }
+          ],
+          "suburbs": []
+        },
+        {
           "id": 18577,
           "title": "Vumatel outage | East London",
           "description": "Vumatel has informed us of a network outage affecting East London, affected clients will experience no connectivity. Vumatel engineers are working on resolving this issue as soon as possible. We sincerely apologise for any inconvenience caused.",
@@ -53,63 +110,6 @@
               "pivot": {
                 "notice_id": 18577,
                 "category_id": 24
-              }
-            }
-          ],
-          "updates": [],
-          "provinces": [
-            {
-              "id": 6,
-              "name": "Eastern Cape",
-              "slug": "eastern-cape"
-            }
-          ],
-          "cities": [
-            {
-              "id": 477,
-              "name": "East London",
-              "slug": "east-london",
-              "province_id": 6
-            }
-          ],
-          "suburbs": []
-        },
-        {
-          "id": 18576,
-          "title": "Frogfoot Outage | East London & Abbotsford",
-          "description": "Frogfoot has informed us of a network outage affecting the East London & Abbotsford nodes, affected clients will experience no connectivity. Frogfoot engineers are working on resolving this issue as soon as possible. We sincerely apologise for any inconvenience caused",
-          "resolution": null,
-          "product_id": 2,
-          "impact_id": 3,
-          "expires_at": null,
-          "resolved_at": null,
-          "should_notify": 0,
-          "created_at": "2026-12-06 05:35:29",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 3,
-            "name": "Medium Impact",
-            "slug": "medium-impact",
-            "description": "A few problems",
-            "order": 2
-          },
-          "categories": [
-            {
-              "id": 7,
-              "name": "Frogfoot",
-              "slug": "frogfoot",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18576,
-                "category_id": 7
               }
             }
           ],
@@ -1077,139 +1077,6 @@
       ],
       "closed": [
         {
-          "id": 18560,
-          "title": "Evotel & Link Layer Outage | KwaZulu-Natal",
-          "description": "Evotel has informed us of a network outage affecting KwaZulu-Natal, affected clients will experience limited to no connectivity. Evotel engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
-          "resolution": "Service has been restored",
-          "product_id": 2,
-          "impact_id": 4,
-          "expires_at": null,
-          "resolved_at": "2026-12-01 19:50:22",
-          "should_notify": 0,
-          "created_at": "2026-12-01 15:17:26",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 4,
-            "name": "High Impact",
-            "slug": "high-impact",
-            "description": "Severe problems",
-            "order": 3
-          },
-          "categories": [
-            {
-              "id": 6,
-              "name": "Evotel",
-              "slug": "evotel",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18560,
-                "category_id": 6
-              }
-            },
-            {
-              "id": 30,
-              "name": "Link Layer",
-              "slug": "link-layer",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18560,
-                "category_id": 30
-              }
-            }
-          ],
-          "updates": [
-            {
-              "id": 1186,
-              "notice_id": 18560,
-              "content": "LinkLayer has confirmed that the network disruption is caused by damage to a fibre cable during road construction work. Excavation work is currently underway to access the damaged fibre cable and obtain sufficient cable length to facilitate the necessary repairs.",
-              "created_by_id": 12,
-              "created_at": "2026-12-01 17:22:20"
-            }
-          ],
-          "provinces": [
-            {
-              "id": 2,
-              "name": "KwaZulu-Natal",
-              "slug": "kwazulu-natal"
-            }
-          ],
-          "cities": [],
-          "suburbs": []
-        },
-        {
-          "id": 18561,
-          "title": "Vumatel Reach Outage | Daveyton",
-          "description": "Vumatel Reach has informed us of a network outage affecting Daveyton, affected clients will experience limited to no connectivity. Vumatel Reach engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
-          "resolution": "Restored",
-          "product_id": 2,
-          "impact_id": 3,
-          "expires_at": null,
-          "resolved_at": "2026-12-04 19:33:59",
-          "should_notify": 0,
-          "created_at": "2026-12-01 15:41:14",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 3,
-            "name": "Medium Impact",
-            "slug": "medium-impact",
-            "description": "A few problems",
-            "order": 2
-          },
-          "categories": [
-            {
-              "id": 27,
-              "name": "Vuma Reach",
-              "slug": "vuma-reach",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18561,
-                "category_id": 27
-              }
-            }
-          ],
-          "updates": [],
-          "provinces": [
-            {
-              "id": 1,
-              "name": "Gauteng",
-              "slug": "gauteng"
-            }
-          ],
-          "cities": [
-            {
-              "id": 2,
-              "name": "Benoni",
-              "slug": "benoni",
-              "province_id": 1
-            }
-          ],
-          "suburbs": [
-            {
-              "id": 1193,
-              "name": "Daveyton",
-              "slug": "daveyton",
-              "city_id": 2
-            }
-          ]
-        },
-        {
           "id": 18564,
           "title": "Evotel outage | Lenasia and Ennerdale",
           "description": "Evotel has informed us of a network outage affecting Lenasia and Ennerdale, affected clients will experience limited to no connectivity. Evotel engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
@@ -1608,16 +1475,16 @@
           ]
         },
         {
-          "id": 18563,
-          "title": "Frogfoot outage | Nelspruit East",
-          "description": "Frogfoot has informed us of a network outage affecting Nelspruit East, affected clients will experience limited to no connectivity. Frogfoot engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
-          "resolution": "Service has been restored",
+          "id": 18576,
+          "title": "Frogfoot Outage | East London & Abbotsford",
+          "description": "Frogfoot has informed us of a network outage affecting the East London & Abbotsford nodes, affected clients will experience no connectivity. Frogfoot engineers are working on resolving this issue as soon as possible. We sincerely apologise for any inconvenience caused",
+          "resolution": null,
           "product_id": 2,
-          "impact_id": 2,
+          "impact_id": 3,
           "expires_at": null,
-          "resolved_at": "2026-12-02 16:48:29",
+          "resolved_at": "2026-12-06 09:45:09",
           "should_notify": 0,
-          "created_at": "2026-12-01 17:20:10",
+          "created_at": "2026-12-06 05:35:29",
           "product": {
             "id": 2,
             "name": "Fibre",
@@ -1627,11 +1494,11 @@
             "has_location": 1
           },
           "impact": {
-            "id": 2,
-            "name": "Low Impact",
-            "slug": "low-impact",
-            "description": "Minor problems",
-            "order": 1
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
           },
           "categories": [
             {
@@ -1641,7 +1508,7 @@
               "product_id": 2,
               "deleted_at": null,
               "pivot": {
-                "notice_id": 18563,
+                "notice_id": 18576,
                 "category_id": 7
               }
             }
@@ -1649,20 +1516,148 @@
           "updates": [],
           "provinces": [
             {
-              "id": 9,
-              "name": "Mpumalanga",
-              "slug": "mpumalanga"
+              "id": 6,
+              "name": "Eastern Cape",
+              "slug": "eastern-cape"
             }
           ],
           "cities": [
             {
-              "id": 674,
-              "name": "Nelspruit",
-              "slug": "nelspruit",
-              "province_id": 9
+              "id": 477,
+              "name": "East London",
+              "slug": "east-london",
+              "province_id": 6
             }
           ],
           "suburbs": []
+        },
+        {
+          "id": 18578,
+          "title": "MetroFibre outage | Rivonia Valley Residential, Rivonia",
+          "description": "MetroFibre has informed us of a network outage affecting Rivonia Valley Residential, Rivonia, affected clients will experience no connectivity. MetroFibre engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
+          "resolution": null,
+          "product_id": 2,
+          "impact_id": 3,
+          "expires_at": null,
+          "resolved_at": "2026-12-06 09:18:39",
+          "should_notify": 0,
+          "created_at": "2026-12-06 07:16:00",
+          "product": {
+            "id": 2,
+            "name": "Fibre",
+            "slug": "fibre-broadband",
+            "sort_order": 2,
+            "description": null,
+            "has_location": 1
+          },
+          "impact": {
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
+          },
+          "categories": [
+            {
+              "id": 9,
+              "name": "MetroFibre",
+              "slug": "metrofibre",
+              "product_id": 2,
+              "deleted_at": null,
+              "pivot": {
+                "notice_id": 18578,
+                "category_id": 9
+              }
+            }
+          ],
+          "updates": [],
+          "provinces": [
+            {
+              "id": 1,
+              "name": "Gauteng",
+              "slug": "gauteng"
+            }
+          ],
+          "cities": [
+            {
+              "id": 16,
+              "name": "Sandton",
+              "slug": "sandton",
+              "province_id": 1
+            }
+          ],
+          "suburbs": [
+            {
+              "id": 63,
+              "name": "Rivonia",
+              "slug": "rivonia",
+              "city_id": 16
+            }
+          ]
+        },
+        {
+          "id": 18579,
+          "title": "MetroFibre outage | Clayville",
+          "description": "MetroFibre has informed us of a network outage affecting Clayville, affected clients will experience no connectivity. MetroFibre engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
+          "resolution": null,
+          "product_id": 2,
+          "impact_id": 3,
+          "expires_at": null,
+          "resolved_at": "2026-12-06 14:00:20",
+          "should_notify": 0,
+          "created_at": "2026-12-06 08:19:08",
+          "product": {
+            "id": 2,
+            "name": "Fibre",
+            "slug": "fibre-broadband",
+            "sort_order": 2,
+            "description": null,
+            "has_location": 1
+          },
+          "impact": {
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
+          },
+          "categories": [
+            {
+              "id": 9,
+              "name": "MetroFibre",
+              "slug": "metrofibre",
+              "product_id": 2,
+              "deleted_at": null,
+              "pivot": {
+                "notice_id": 18579,
+                "category_id": 9
+              }
+            }
+          ],
+          "updates": [],
+          "provinces": [
+            {
+              "id": 1,
+              "name": "Gauteng",
+              "slug": "gauteng"
+            }
+          ],
+          "cities": [
+            {
+              "id": 13,
+              "name": "Olifantsfontein",
+              "slug": "olifantsfontein",
+              "province_id": 1
+            }
+          ],
+          "suburbs": [
+            {
+              "id": 612,
+              "name": "Clayville",
+              "slug": "clayville",
+              "city_id": 13
+            }
+          ]
         },
         {
           "id": 18569,
