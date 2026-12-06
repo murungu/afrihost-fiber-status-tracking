@@ -7,63 +7,6 @@
     "notices": {
       "open": [
         {
-          "id": 18580,
-          "title": "Frogfoot degraded services | Nelspruit",
-          "description": "Frogfoot has informed us of a network problem affecting Nelspruit, affected clients will experience degraded services. Frogfoot engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
-          "resolution": null,
-          "product_id": 2,
-          "impact_id": 3,
-          "expires_at": null,
-          "resolved_at": null,
-          "should_notify": 0,
-          "created_at": "2026-12-06 12:05:48",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 3,
-            "name": "Medium Impact",
-            "slug": "medium-impact",
-            "description": "A few problems",
-            "order": 2
-          },
-          "categories": [
-            {
-              "id": 7,
-              "name": "Frogfoot",
-              "slug": "frogfoot",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18580,
-                "category_id": 7
-              }
-            }
-          ],
-          "updates": [],
-          "provinces": [
-            {
-              "id": 9,
-              "name": "Mpumalanga",
-              "slug": "mpumalanga"
-            }
-          ],
-          "cities": [
-            {
-              "id": 674,
-              "name": "Nelspruit",
-              "slug": "nelspruit",
-              "province_id": 9
-            }
-          ],
-          "suburbs": []
-        },
-        {
           "id": 18577,
           "title": "Vumatel outage | East London",
           "description": "Vumatel has informed us of a network outage affecting East London, affected clients will experience no connectivity. Vumatel engineers are working on resolving this issue as soon as possible. We sincerely apologise for any inconvenience caused.",
@@ -1077,70 +1020,6 @@
       ],
       "closed": [
         {
-          "id": 18564,
-          "title": "Evotel outage | Lenasia and Ennerdale",
-          "description": "Evotel has informed us of a network outage affecting Lenasia and Ennerdale, affected clients will experience limited to no connectivity. Evotel engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
-          "resolution": "Reason for Outage: Under investigation.\n\nService has been restored for the majority of affected customers, with only a few customers still experiencing service disruptions.\n\nOur technical team is attending to the remaining affected customers and will continue working to ensure that all outstanding connectivity issues are resolved as soon as possible.",
-          "product_id": 2,
-          "impact_id": 3,
-          "expires_at": null,
-          "resolved_at": "2026-12-04 14:04:33",
-          "should_notify": 0,
-          "created_at": "2026-12-01 17:27:30",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 3,
-            "name": "Medium Impact",
-            "slug": "medium-impact",
-            "description": "A few problems",
-            "order": 2
-          },
-          "categories": [
-            {
-              "id": 6,
-              "name": "Evotel",
-              "slug": "evotel",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18564,
-                "category_id": 6
-              }
-            }
-          ],
-          "updates": [],
-          "provinces": [
-            {
-              "id": 1,
-              "name": "Gauteng",
-              "slug": "gauteng"
-            }
-          ],
-          "cities": [
-            {
-              "id": 8,
-              "name": "Johannesburg",
-              "slug": "johannesburg",
-              "province_id": 1
-            }
-          ],
-          "suburbs": [
-            {
-              "id": 661,
-              "name": "Lenasia",
-              "slug": "lenasia",
-              "city_id": 8
-            }
-          ]
-        },
-        {
           "id": 18565,
           "title": "FMAS Outage | Cosmo Creek, Brentwood & Cosmo City",
           "description": "FMAS has informed us of a network outage affecting Cosmo Creek, Brentwood & Cosmo City, affected clients will experience limited to no connectivity. FMAS engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
@@ -1658,6 +1537,63 @@
               "city_id": 13
             }
           ]
+        },
+        {
+          "id": 18580,
+          "title": "Frogfoot degraded services | Nelspruit",
+          "description": "Frogfoot has informed us of a network problem affecting Nelspruit, affected clients will experience degraded services. Frogfoot engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused.",
+          "resolution": null,
+          "product_id": 2,
+          "impact_id": 3,
+          "expires_at": null,
+          "resolved_at": "2026-12-06 15:17:11",
+          "should_notify": 0,
+          "created_at": "2026-12-06 12:05:48",
+          "product": {
+            "id": 2,
+            "name": "Fibre",
+            "slug": "fibre-broadband",
+            "sort_order": 2,
+            "description": null,
+            "has_location": 1
+          },
+          "impact": {
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
+          },
+          "categories": [
+            {
+              "id": 7,
+              "name": "Frogfoot",
+              "slug": "frogfoot",
+              "product_id": 2,
+              "deleted_at": null,
+              "pivot": {
+                "notice_id": 18580,
+                "category_id": 7
+              }
+            }
+          ],
+          "updates": [],
+          "provinces": [
+            {
+              "id": 9,
+              "name": "Mpumalanga",
+              "slug": "mpumalanga"
+            }
+          ],
+          "cities": [
+            {
+              "id": 674,
+              "name": "Nelspruit",
+              "slug": "nelspruit",
+              "province_id": 9
+            }
+          ],
+          "suburbs": []
         },
         {
           "id": 18569,
