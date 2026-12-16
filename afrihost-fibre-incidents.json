@@ -7,16 +7,16 @@
     "notices": {
       "open": [
         {
-          "id": 18628,
-          "title": "Metrofibre outage | Kwa-Thema",
-          "description": "Metrofibre has informed us of a network outage affecting Kwa-Thema, affected clients will experience no connectivity. Metrofibre engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
+          "id": 18630,
+          "title": "Metrofibre outage | Ikhutseng, Northern Cape",
+          "description": "Metrofibre has informed us of a network outage affecting Ikhutseng, Northern Cape, affected clients will experience no connectivity. Metrofibre engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
           "resolution": null,
           "product_id": 2,
           "impact_id": 3,
           "expires_at": null,
           "resolved_at": null,
           "should_notify": 0,
-          "created_at": "2026-12-15 06:00:37",
+          "created_at": "2026-12-15 10:51:07",
           "product": {
             "id": 2,
             "name": "Fibre",
@@ -40,7 +40,64 @@
               "product_id": 2,
               "deleted_at": null,
               "pivot": {
-                "notice_id": 18628,
+                "notice_id": 18630,
+                "category_id": 9
+              }
+            }
+          ],
+          "updates": [],
+          "provinces": [
+            {
+              "id": 5,
+              "name": "Northern Cape",
+              "slug": "northern-cape"
+            }
+          ],
+          "cities": [
+            {
+              "id": 408,
+              "name": "Warrenton",
+              "slug": "warrenton",
+              "province_id": 5
+            }
+          ],
+          "suburbs": []
+        },
+        {
+          "id": 18629,
+          "title": "Metrofibre outage | South Crest",
+          "description": "Metrofibre has informed us of a network outage affecting South Crest, affected clients will experience no connectivity. Metrofibre engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
+          "resolution": null,
+          "product_id": 2,
+          "impact_id": 3,
+          "expires_at": null,
+          "resolved_at": null,
+          "should_notify": 0,
+          "created_at": "2026-12-15 10:45:16",
+          "product": {
+            "id": 2,
+            "name": "Fibre",
+            "slug": "fibre-broadband",
+            "sort_order": 2,
+            "description": null,
+            "has_location": 1
+          },
+          "impact": {
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
+          },
+          "categories": [
+            {
+              "id": 9,
+              "name": "MetroFibre",
+              "slug": "metrofibre",
+              "product_id": 2,
+              "deleted_at": null,
+              "pivot": {
+                "notice_id": 18629,
                 "category_id": 9
               }
             }
@@ -55,18 +112,18 @@
           ],
           "cities": [
             {
-              "id": 37,
-              "name": "Springs",
-              "slug": "springs",
+              "id": 21,
+              "name": "Alberton",
+              "slug": "alberton",
               "province_id": 1
             }
           ],
           "suburbs": [
             {
-              "id": 1618,
-              "name": "Kwa Thema",
-              "slug": "kwa-thema",
-              "city_id": 37
+              "id": 346,
+              "name": "South Crest",
+              "slug": "south-crest",
+              "city_id": 21
             }
           ]
         },
@@ -191,71 +248,6 @@
           "suburbs": []
         },
         {
-          "id": 18617,
-          "title": "Evotel outage | Postmasburg",
-          "description": "Evotel has informed us of a network outage affecting Postmasburg, affected clients will experience limited to no connectivity. Evotel engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
-          "resolution": null,
-          "product_id": 2,
-          "impact_id": 3,
-          "expires_at": null,
-          "resolved_at": null,
-          "should_notify": 0,
-          "created_at": "2026-12-12 08:17:11",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 3,
-            "name": "Medium Impact",
-            "slug": "medium-impact",
-            "description": "A few problems",
-            "order": 2
-          },
-          "categories": [
-            {
-              "id": 6,
-              "name": "Evotel",
-              "slug": "evotel",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18617,
-                "category_id": 6
-              }
-            }
-          ],
-          "updates": [
-            {
-              "id": 1188,
-              "notice_id": 18617,
-              "content": "Please be advised that Evotel technical team is continuing with the cable-pulling work as part of the ongoing restoration efforts. The team is working through the affected sections while conducting further assessments to identify any remaining faults and restore connectivity to the outstanding affected customers.",
-              "created_by_id": 12,
-              "created_at": "2026-12-14 18:17:57"
-            }
-          ],
-          "provinces": [
-            {
-              "id": 5,
-              "name": "Northern Cape",
-              "slug": "northern-cape"
-            }
-          ],
-          "cities": [
-            {
-              "id": 381,
-              "name": "Postmasburg",
-              "slug": "postmasburg",
-              "province_id": 5
-            }
-          ],
-          "suburbs": []
-        },
-        {
           "id": 18621,
           "title": "Frogfoot outage | Sea Park",
           "description": "Frogfoot has informed us of a network outage affecting Sea Park; affected clients will experience limited to no connectivity. Frogfoot engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
@@ -321,63 +313,6 @@
         }
       ],
       "closed": [
-        {
-          "id": 18614,
-          "title": "Vumatel outage | Umdloti",
-          "description": "Vumatel has informed us of a network outage affecting Umdloti, affected clients will experience limited to no connectivity. Vumatel engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
-          "resolution": "All services have restored",
-          "product_id": 2,
-          "impact_id": 3,
-          "expires_at": null,
-          "resolved_at": "2026-12-12 17:15:07",
-          "should_notify": 0,
-          "created_at": "2026-12-11 13:58:30",
-          "product": {
-            "id": 2,
-            "name": "Fibre",
-            "slug": "fibre-broadband",
-            "sort_order": 2,
-            "description": null,
-            "has_location": 1
-          },
-          "impact": {
-            "id": 3,
-            "name": "Medium Impact",
-            "slug": "medium-impact",
-            "description": "A few problems",
-            "order": 2
-          },
-          "categories": [
-            {
-              "id": 18,
-              "name": "Vumatel",
-              "slug": "vumatel",
-              "product_id": 2,
-              "deleted_at": null,
-              "pivot": {
-                "notice_id": 18614,
-                "category_id": 18
-              }
-            }
-          ],
-          "updates": [],
-          "provinces": [
-            {
-              "id": 2,
-              "name": "KwaZulu-Natal",
-              "slug": "kwazulu-natal"
-            }
-          ],
-          "cities": [
-            {
-              "id": 176,
-              "name": "Umdloti",
-              "slug": "umdloti",
-              "province_id": 2
-            }
-          ],
-          "suburbs": []
-        },
         {
           "id": 18615,
           "title": "Frogfoot outage | Port Elizabeth",
@@ -488,6 +423,71 @@
               "name": "Stilbaai",
               "slug": "stilbaai",
               "province_id": 3
+            }
+          ],
+          "suburbs": []
+        },
+        {
+          "id": 18617,
+          "title": "Evotel outage | Postmasburg",
+          "description": "Evotel has informed us of a network outage affecting Postmasburg, affected clients will experience limited to no connectivity. Evotel engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
+          "resolution": null,
+          "product_id": 2,
+          "impact_id": 3,
+          "expires_at": null,
+          "resolved_at": "2026-12-15 20:08:05",
+          "should_notify": 0,
+          "created_at": "2026-12-12 08:17:11",
+          "product": {
+            "id": 2,
+            "name": "Fibre",
+            "slug": "fibre-broadband",
+            "sort_order": 2,
+            "description": null,
+            "has_location": 1
+          },
+          "impact": {
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
+          },
+          "categories": [
+            {
+              "id": 6,
+              "name": "Evotel",
+              "slug": "evotel",
+              "product_id": 2,
+              "deleted_at": null,
+              "pivot": {
+                "notice_id": 18617,
+                "category_id": 6
+              }
+            }
+          ],
+          "updates": [
+            {
+              "id": 1188,
+              "notice_id": 18617,
+              "content": "Please be advised that Evotel technical team is continuing with the cable-pulling work as part of the ongoing restoration efforts. The team is working through the affected sections while conducting further assessments to identify any remaining faults and restore connectivity to the outstanding affected customers.",
+              "created_by_id": 12,
+              "created_at": "2026-12-14 18:17:57"
+            }
+          ],
+          "provinces": [
+            {
+              "id": 5,
+              "name": "Northern Cape",
+              "slug": "northern-cape"
+            }
+          ],
+          "cities": [
+            {
+              "id": 381,
+              "name": "Postmasburg",
+              "slug": "postmasburg",
+              "province_id": 5
             }
           ],
           "suburbs": []
@@ -887,16 +887,16 @@
           ]
         },
         {
-          "id": 18613,
-          "title": "Metrofibre maintenance | Pietermaritzburg",
-          "description": "Metrofibre is conducting maintenance in Pietermaritzburg from Dec 11, 2026 at 08:00 to Dec 14, 2026 at 18:00 users affected may experience limited to no connectivity during the maintenance window. We apologize for any inconvenience caused.",
+          "id": 18628,
+          "title": "Metrofibre outage | Kwa-Thema",
+          "description": "Metrofibre has informed us of a network outage affecting Kwa-Thema, affected clients will experience no connectivity. Metrofibre engineers are working on resolving this issue as soon as possible. We sincerely apologize for any inconvenience caused",
           "resolution": null,
           "product_id": 2,
-          "impact_id": 1,
+          "impact_id": 3,
           "expires_at": null,
-          "resolved_at": "2026-12-14 18:11:32",
+          "resolved_at": "2026-12-15 15:20:05",
           "should_notify": 0,
-          "created_at": "2026-12-11 09:49:01",
+          "created_at": "2026-12-15 06:00:37",
           "product": {
             "id": 2,
             "name": "Fibre",
@@ -906,11 +906,11 @@
             "has_location": 1
           },
           "impact": {
-            "id": 1,
-            "name": "Maintenance",
-            "slug": "maintenance",
-            "description": "Maintenance",
-            "order": 0
+            "id": 3,
+            "name": "Medium Impact",
+            "slug": "medium-impact",
+            "description": "A few problems",
+            "order": 2
           },
           "categories": [
             {
@@ -920,7 +920,7 @@
               "product_id": 2,
               "deleted_at": null,
               "pivot": {
-                "notice_id": 18613,
+                "notice_id": 18628,
                 "category_id": 9
               }
             }
@@ -928,20 +928,27 @@
           "updates": [],
           "provinces": [
             {
-              "id": 2,
-              "name": "KwaZulu-Natal",
-              "slug": "kwazulu-natal"
+              "id": 1,
+              "name": "Gauteng",
+              "slug": "gauteng"
             }
           ],
           "cities": [
             {
-              "id": 87,
-              "name": "Pietermaritzburg",
-              "slug": "pietermaritzburg",
-              "province_id": 2
+              "id": 37,
+              "name": "Springs",
+              "slug": "springs",
+              "province_id": 1
             }
           ],
-          "suburbs": []
+          "suburbs": [
+            {
+              "id": 1618,
+              "name": "Kwa Thema",
+              "slug": "kwa-thema",
+              "city_id": 37
+            }
+          ]
         }
       ]
     },
